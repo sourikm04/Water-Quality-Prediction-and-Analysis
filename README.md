@@ -37,7 +37,7 @@ The dataset (`water_potability.csv`) contains **3,276 water samples** across **9
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/Water-Quality-Prediction-and-Analysis.git
+   git clone https://github.com/sourikm04/Water-Quality-Prediction-and-Analysis.git
    cd Water-Quality-Prediction-and-Analysis
    ```
 2. Install the required libraries:
