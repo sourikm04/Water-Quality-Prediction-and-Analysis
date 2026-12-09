@@ -31,7 +31,7 @@ The dataset (`water_potability.csv`) contains **3,276 water samples** across **9
 ├── water_potability_rf_model.pkl      # Saved trained Random Forest classification pipeline
 ├── requirements.txt                   # Python dependencies
 ├── README.md                          # Project documentation
-└── Water_Quality_Prediction.ppt       # Project presentation
+└── Water_Quality_Prediction.pptx       # Project presentation
 ```
 
 ## 🚀 How to Run
