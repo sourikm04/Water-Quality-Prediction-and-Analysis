@@ -30,15 +30,15 @@ The dataset (`water_potability.csv`) contains **3,276 water samples** across **9
 ├── water_potability.csv               # Dataset provided for the project
 ├── water_potability_rf_model.pkl      # Saved trained Random Forest classification pipeline
 ├── requirements.txt                   # Python dependencies
-└── README.md                          # Project documentation
+├── README.md                          # Project documentation
 └── Water_Quality_Prediction.ppt       # Project presentation
 ```
 
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/VOIS-AICTE-Water-Potability-Prediction.git
-   cd VOIS-AICTE-Water-Potability-Prediction
+   git clone https://github.com/<your-username>/Water-Quality-Prediction-and-Analysis.git
+   cd Water-Quality-Prediction-and-Analysis
    ```
 2. Install the required libraries:
    ```bash
